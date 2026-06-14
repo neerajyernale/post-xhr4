@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+        crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="assets/style.css" >
+</head>
+<body>
+  <div class="container-fluid">
+  <div class="card ">
+    <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+      <div class="heading d-flex align-items-center">
+        <i class="fa-solid fa-calendar"></i>
+        <h5 class="ml-2 mb-0">Post Management System</h5>
+      </div>
+      <button class="btn btn-sm bg-white text-primary rounded-sm">
+        <i class="fa-solid fa-plus"></i> Add User
+      </button>
+    </div>
+    <div class="card mt-3 col-md-8 offset-md-2 mb-2 shadow">
+        <div class="card-header d-flex align-items-center bg-white">
+            <i class="fa-solid fa-2x fa-pen-to-square text-primary"></i>
+            <h1 class="ml-2 text-primary">Create/Update Post</h1> 
+        </div>
+        <div class="card-body rounded ">
+           
+                <form id="postForm">
+                    <div class="row">
+                    <div class="form-group col-md-4">
+                        <label for="title">Title*</label> 
+                        <input type="text" class="form-control" id="title" placeholder="Enter Title">
+                    </div>
+                    <div class="form-group col-md-4">
+                        <label for="title">Body*</label> 
+                        <textarea type="text" class="form-control" id="body" placeholder="Enter description"
+                        rows="2"></textarea>
+                    </div>
+                     <div class="form-group col-md-4">
+                            <label for="title">User*</label>
+                            <select id="userId" class="form-control">
+                                    <option value="1">User 1</option>
+                                    <option value="2">User 2</option>
+                                    <option value="3">User 3</option>
+                                    <option value="4">User 4</option>
+                                    <option value="5">User 5</option>
+                                    <option value="6">User 6</option>
+                                    <option value="7">User 7</option>
+                                    <option value="8">User 8</option>
+                                    <option value="9">User 9</option>
+                                    <option value="10">User 10</option>
+                                </select>
+                        </div>
+                         <div class="card-footer d-flex justify-content-between w-100">
+                        <button class="btn btn-sm btn-info  text-white" id="addBtn">
+                            <i class="fa-solid fa-user-plus"></i>
+                            Add User</button>
+
+
+                            <button class="btn btn-success btn-sm" type="button" id="updateBtn">
+                            <i class="fa-solid fa-pen"></i>
+                            <span class="ml-2"></span>
+                            Update User
+                           </button>
+                        </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="col-md-12">
+        <div class="card mt-3">
+            <table class="table table-rounded">
+                <thead class="bg-primary text-white">
+                    <tr>
+                        <th>#</th>
+                        <th>Title</th>
+                        <th>Body</th>
+                        <th>User</th>
+                        <th>action</th>
+                    </tr>
+                </thead>
+                <tbody id="userContainer"></tbody>
+            </table>
+        </div>
+    </div>
+ 
+</div>
+
+
+    
+       
+  
+    
+<script src="assets/app.js"></script>
+</body>
+</html>
